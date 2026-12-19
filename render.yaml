@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: solar-asset-360-v5
+    runtime: static
+    buildCommand: ''
+    staticPublishPath: .
